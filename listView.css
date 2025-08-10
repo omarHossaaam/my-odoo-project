@@ -1,0 +1,114 @@
+/* Base container */
+.o_list_view {
+  margin: 40px auto;
+  max-width: 750px;
+  padding: 30px;
+  background: #fefefe;
+  border-radius: 18px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.07);
+  font-family: 'Poppins', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Header */
+.o_list_header {
+  font-size: 32px;
+  font-weight: 700;
+  color: #444;
+  text-align: center;
+  margin-bottom: 30px;
+  background: linear-gradient(90deg, #ff9a9e, #fad0c4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 12px;
+}
+
+/* Card design */
+.o_list_card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white pink;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.o_list_card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+  background: linear-gradient(to right, #ffffff, #f5f7fa);
+}
+
+/* Avatar with dynamic gradient */
+.o_list_avatar {
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #fff;
+  font-size: 20px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Info section */
+.o_list_info {
+  flex-grow: 1;
+  margin-left: 20px;
+}
+
+.o_list_name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 4px;
+}
+
+.o_list_postcode {
+  font-size: 15px;
+  color: #7f8c8d;
+}
+
+/* Badge */
+.o_list_badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.o_list_badge span {
+  background: linear-gradient(135deg, #42e695, #3bb2b8);
+  color: black;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .o_list_card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 16px;
+  }
+
+  .o_list_info {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .o_list_badge {
+    top: auto;
+    bottom: 15px;
+    right: 15px;
+  }
+}

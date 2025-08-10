@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<templates xml:space="preserve" name="list_view">
+  <t t-name="real_state.ListView">
+    <div class="o_list_view">
+      <div class="o_list_header"> Properties</div>
+
+        <t t-foreach="[{'name': 'Property One', 'postcode': 'P10234'}, {'name': 'Property Two', 'postcode': 'P20456'}, {'name': 'Beach House', 'postcode': 'P78654'}, {'name': 'Allamien', 'postcode': 'P78656'}, {'name': 'ard el azzazin', 'postcode': 'P78659'}, {'name': 'street no.20', 'postcode': 'P28680'},  {'name': 'el king', 'postcode': 'P78180'},  {'name': 'st.45', 'postcode': 'P78685'},  {'name': 'askndar', 'postcode': 'P709810'},  {'name': 'Marrassi', 'postcode': 'P78120'}]"
+           t-as="property" t-index="i" t-key="i">
+
+        <div class="o_list_card">
+          <div class="o_list_avatar"
+               t-att-style="'background: ' + (i % 2 === 0 ? 'linear-gradient(135deg, #FFB6C1, #FF69B4)' : 'linear-gradient(135deg, #90CAF9, #2196F3)')">
+            <t t-esc="property.name[0]"/>
+          </div>
+            <div class="o_list_info">
+            <div class="o_list_name">
+              <t t-esc="property.name"/>
+            </div>
+                <div class="o_list_postcode">
+              <t t-esc="property.postcode"/>
+            </div>
+          </div>
+            <div class="o_list_badge">
+            <span>For Sale</span>
+          </div>
+        </div>
+      </t>
+    </div>
+  </t>
+</templates>
